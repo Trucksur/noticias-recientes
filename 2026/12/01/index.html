@@ -1,0 +1,690 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noticias Relevantes · Covey · 01.12.2026</title>
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+
+<style>
+  :root {
+    color-scheme: light;
+
+    --navy:        #1E2761;
+    --navy-deep:   #0F1740;
+    --navy-mid:    #2A3370;
+    --navy-light:  #3D4FA0;
+    --orange:      #F5A623;
+    --ink:         #171C33;
+    --body:        #4C566B;
+    --muted:       #7B8598;
+    --hairline:    #DCE1EA;
+    --surface:     #FFFFFF;
+    --surface-alt: #F3F5FA;
+    --ground:      #EBEEF4;
+    --brick:       #A93B2C;
+
+    --f-display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+    --f-body:    "Source Serif 4", Georgia, "Times New Roman", serif;
+    --f-data:    "IBM Plex Mono", "SFMono-Regular", Consolas, monospace;
+
+    --measure: 68ch;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --navy:        #8FA0E8;
+      --navy-deep:   #0B1030;
+      --navy-mid:    #A9B6EE;
+      --navy-light:  #7A8CD8;
+      --orange:      #F7B54A;
+      --ink:         #E8ECF7;
+      --body:        #B3BCD2;
+      --muted:       #8A94AC;
+      --hairline:    #2A3159;
+      --surface:     #141A38;
+      --surface-alt: #1A2145;
+      --ground:      #0B1030;
+      --brick:       #E08375;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --navy:        #8FA0E8;
+    --navy-deep:   #0B1030;
+    --navy-mid:    #A9B6EE;
+    --navy-light:  #7A8CD8;
+    --orange:      #F7B54A;
+    --ink:         #E8ECF7;
+    --body:        #B3BCD2;
+    --muted:       #8A94AC;
+    --hairline:    #2A3159;
+    --surface:     #141A38;
+    --surface-alt: #1A2145;
+    --ground:      #0B1030;
+    --brick:       #E08375;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    background: var(--ground);
+    color: var(--body);
+    font-family: var(--f-body);
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  img { max-width: 100%; }
+
+  .sheet {
+    max-width: 860px;
+    margin: 0 auto;
+    background: var(--surface);
+    min-height: 100vh;
+  }
+
+  /* ---------- Masthead ---------- */
+
+  .masthead {
+    background: var(--navy-deep);
+    color: #fff;
+    padding: 34px 44px 26px;
+  }
+
+  .masthead-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px 24px;
+  }
+
+  .wordmark {
+    font-family: var(--f-display);
+    font-weight: 800;
+    font-size: 26px;
+    letter-spacing: 0.10em;
+    color: #fff;
+    line-height: 1;
+  }
+
+  .wordmark span {
+    display: block;
+    font-family: var(--f-data);
+    font-size: 10px;
+    font-weight: 400;
+    letter-spacing: 0.16em;
+    color: rgba(255,255,255,0.62);
+    margin-top: 7px;
+  }
+
+  .edition {
+    font-family: var(--f-data);
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-align: right;
+    color: rgba(255,255,255,0.72);
+  }
+
+  .edition strong {
+    display: block;
+    font-weight: 500;
+    color: #fff;
+    font-size: 12px;
+    margin-bottom: 3px;
+  }
+
+  .masthead h1 {
+    font-family: var(--f-display);
+    font-weight: 700;
+    font-size: clamp(28px, 5vw, 40px);
+    line-height: 1.08;
+    letter-spacing: -0.015em;
+    color: #fff;
+    margin: 26px 0 8px;
+    text-wrap: balance;
+  }
+
+  .masthead p {
+    margin: 0;
+    max-width: 56ch;
+    font-size: 15px;
+    color: rgba(255,255,255,0.74);
+  }
+
+  .rule-accent {
+    height: 5px;
+    background: var(--orange);
+  }
+
+  /* ---------- Page body ---------- */
+
+  main {
+    padding: 0 44px 8px;
+  }
+
+  section {
+    padding: 34px 0;
+    border-top: 1px solid var(--hairline);
+  }
+
+  section:first-of-type { border-top: 0; }
+
+  .badge {
+    display: inline-block;
+    font-family: var(--f-data);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #fff;
+    background: var(--navy-deep);
+    padding: 4px 9px;
+    border-radius: 2px;
+  }
+
+  :root[data-theme="dark"] .badge,
+  :root:not([data-theme="light"]) .badge { color: #fff; }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .badge {
+      background: var(--navy-light);
+      color: #0B1030;
+    }
+  }
+
+  :root[data-theme="dark"] .badge {
+    background: var(--navy-light);
+    color: #0B1030;
+  }
+
+  h2 {
+    font-family: var(--f-display);
+    font-weight: 700;
+    font-size: 23px;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+    margin: 14px 0 4px;
+    text-wrap: balance;
+  }
+
+  .section-note {
+    font-family: var(--f-data);
+    font-size: 11.5px;
+    color: var(--muted);
+    margin: 0 0 22px;
+    letter-spacing: 0.02em;
+  }
+
+  /* ---------- Executive summary ---------- */
+
+  .exec {
+    background: var(--surface-alt);
+    padding: 28px 30px;
+    margin: 0 0 4px;
+    border-left: 5px solid var(--orange);
+  }
+
+  .exec h2 { margin-top: 10px; }
+
+  .exec .section-note { margin: 0; }
+
+  .exec ol {
+    list-style: none;
+    margin: 18px 0 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    counter-reset: keyline;
+  }
+
+  /* Sangría colgante robusta: no usar grid aquí. Un nodo de texto suelto
+     dentro del <li> se convertiría en una celda propia y saldría en vertical. */
+  .exec li {
+    position: relative;
+    padding-left: 38px;
+    max-width: var(--measure);
+    counter-increment: keyline;
+  }
+
+  .exec li::before {
+    content: counter(keyline, decimal-leading-zero);
+    position: absolute;
+    left: 0;
+    top: 0;
+    line-height: 1.6;
+    font-family: var(--f-data);
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--navy);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .exec li b {
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  /* ---------- Items ---------- */
+
+  .items {
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+  }
+
+  .item {
+    display: grid;
+    grid-template-columns: 3px 1fr;
+    gap: 0 18px;
+  }
+
+  .item-rail { background: var(--hairline); border-radius: 2px; }
+  .item.alta    .item-rail { background: var(--navy); }
+  .item.media   .item-rail { background: var(--navy-light); }
+  .item.contexto .item-rail { background: var(--hairline); }
+
+  .item-body { min-width: 0; }
+
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 10px;
+    font-family: var(--f-data);
+    font-size: 11px;
+    letter-spacing: 0.04em;
+    color: var(--muted);
+    text-transform: uppercase;
+  }
+
+  .chip {
+    border: 1px solid currentColor;
+    border-radius: 2px;
+    padding: 1px 6px;
+    font-size: 9.5px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+  }
+
+  .chip.alta     { color: var(--brick); }
+  .chip.media    { color: var(--navy-light); }
+  .chip.contexto { color: var(--muted); }
+
+  .item h3 {
+    font-family: var(--f-display);
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 1.3;
+    color: var(--ink);
+    margin: 9px 0 8px;
+    max-width: var(--measure);
+    text-wrap: balance;
+  }
+
+  .item p {
+    margin: 0 0 10px;
+    max-width: var(--measure);
+  }
+
+  .why {
+    font-family: var(--f-display);
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--ink);
+    max-width: var(--measure);
+    padding-left: 14px;
+    border-left: 2px solid var(--orange);
+    margin: 0 0 10px;
+  }
+
+  .why b {
+    font-weight: 600;
+    letter-spacing: 0.02em;
+  }
+
+  .src {
+    font-family: var(--f-data);
+    font-size: 11px;
+    letter-spacing: 0.02em;
+  }
+
+  a {
+    color: var(--navy);
+    text-decoration-color: var(--hairline);
+    text-underline-offset: 3px;
+  }
+
+  a:hover { text-decoration-color: var(--orange); }
+  a:focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; }
+
+  /* ---------- Stats ---------- */
+
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1px;
+    background: var(--hairline);
+    border-block: 1px solid var(--hairline);
+    margin: 0 0 26px;
+  }
+
+  .stat {
+    background: var(--surface);
+    padding: 18px 16px 16px;
+  }
+
+  .stat .n {
+    font-family: var(--f-display);
+    font-weight: 700;
+    font-size: 27px;
+    line-height: 1;
+    color: var(--navy);
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.02em;
+  }
+
+  .stat .d {
+    font-family: var(--f-data);
+    font-size: 10.5px;
+    color: var(--muted);
+    letter-spacing: 0.04em;
+    line-height: 1.45;
+    margin-top: 8px;
+    text-transform: uppercase;
+  }
+
+  /* ---------- Empty state ---------- */
+
+  .empty {
+    font-family: var(--f-data);
+    font-size: 12.5px;
+    color: var(--muted);
+    background: var(--surface-alt);
+    padding: 16px 18px;
+    border-left: 3px solid var(--hairline);
+    letter-spacing: 0.01em;
+  }
+
+  .empty b { color: var(--ink); font-weight: 600; }
+
+  /* ---------- Watchlist ---------- */
+
+  .watch {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  /* Columna fija para que la etiqueta temporal alinee en todas las filas. */
+  .watch li {
+    display: grid;
+    grid-template-columns: 132px 1fr;
+    gap: 14px;
+    align-items: baseline;
+    max-width: calc(var(--measure) + 146px);
+  }
+
+  .watch .when {
+    font-family: var(--f-data);
+    font-size: 10.5px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    line-height: 1.5;
+    text-transform: uppercase;
+    color: var(--orange);
+  }
+
+  .watch b { color: var(--ink); font-weight: 600; }
+
+  /* ---------- Sources ---------- */
+
+  .sources {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    font-family: var(--f-data);
+    font-size: 12px;
+  }
+
+  .sources li {
+    display: grid;
+    grid-template-columns: 22px 1fr;
+    gap: 8px;
+    color: var(--muted);
+  }
+
+  .sources span { font-variant-numeric: tabular-nums; }
+
+  .sources + .section-note { margin-top: 26px; }
+
+  /* ---------- Method + footer ---------- */
+
+  .method {
+    font-family: var(--f-data);
+    font-size: 11px;
+    line-height: 1.7;
+    color: var(--muted);
+    padding: 24px 0 30px;
+    border-top: 1px solid var(--hairline);
+    max-width: 74ch;
+  }
+
+  footer {
+    background: var(--navy-deep);
+    color: rgba(255,255,255,0.6);
+    padding: 16px 44px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    justify-content: space-between;
+    align-items: center;
+    font-family: var(--f-data);
+    font-size: 10.5px;
+    letter-spacing: 0.08em;
+  }
+
+  footer .mark {
+    font-family: var(--f-display);
+    font-weight: 800;
+    font-size: 12px;
+    letter-spacing: 0.16em;
+    color: #fff;
+  }
+
+  @media (max-width: 620px) {
+    .masthead, main, footer { padding-inline: 24px; }
+    .exec { padding: 22px 20px; }
+    .stats { grid-template-columns: 1fr; }
+    .edition { text-align: left; }
+  }
+
+  @media print {
+    body { background: #fff; }
+    .sheet { max-width: none; }
+    section { break-inside: avoid; }
+    .item { break-inside: avoid; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; transition: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<div class="sheet">
+
+  <header class="masthead">
+    <div class="masthead-top">
+      <div class="wordmark">COVEY<span>NOTICIAS RECIENTES</span></div>
+      <div class="edition">
+        <strong>Edición 01.12.2026</strong>
+        Martes · Desde la edición del 30.11<br>Actualizado 07:07 CET
+      </div>
+    </div>
+    <h1>Sin operaciones nuevas en la competencia; el tribunal de Lyon retrasa al 22 de diciembre la decisión sobre la venta del carrocero frigorífico Lamberet, que admite ofertas hasta el día 7</h1>
+    <p>Informe diario de menciones, competidores, mercado y regulación para el alquiler y renting de vehículos industriales en España.</p>
+  </header>
+  <div class="rule-accent"></div>
+
+  <main>
+
+    <section class="exec">
+      <span class="badge">Resumen ejecutivo</span>
+      <h2>Lo que necesitas saber hoy</h2>
+      <p class="section-note">Nuevas 1 · Actualizadas 1 · Menciones 0 · Competencia 0 · Sector 1 · Regulación 1</p>
+      <ol>
+        <li><div><b>No hay operaciones corporativas nuevas en la competencia entre ayer y hoy.</b> Se ha buscado en español, francés e inglés y en la prensa especializada de España, Francia y Reino Unido. La venta de Fraikin a Asterion sigue pendiente de la autorización de competencia y de la consulta a los empleados, con cierre previsto en el primer trimestre de 2027 [03].</div></li>
+        <li><div><b>La decisión sobre quién se queda con Lamberet se retrasa al 22 de diciembre.</b> El tribunal económico de Lyon estudiará ese día las ofertas por el carrocero frigorífico francés, que está en concurso desde el 2 de julio. Se pueden presentar ofertas nuevas hasta el lunes 7 de diciembre a mediodía. La de Schmitz Cargobull es una de ellas, pero no la única [01]. Su oferta incluye la filial Lamberet Vehículos Frigoríficos [04].</div></li>
+        <li><div><b>Ya está publicado el calendario de prohibiciones a camiones en Europa estas Navidades.</b> En la mayoría de los países afecta a los camiones de más de 7,5 t, y en Suiza y Austria también a algunos vehículos de más de 3,5 t, entre el 8 de diciembre y el 2 de enero. El artículo no recoge las restricciones de España [02].</div></li>
+      </ol>
+    </section>
+
+    <section>
+      <span class="badge">Menciones de Covey</span>
+      <h2>Covey en los medios</h2>
+      <p class="section-note">Menciones externas en prensa, sectorial, notas de prensa y licitaciones · 30.11–01.12.2026</p>
+      <div class="empty">
+        <b>Sin menciones externas en la ventana.</b> Se ha buscado «Covey» junto a alquiler de furgonetas, descartando los resultados sobre Stephen Covey, FranklinCovey y personas apellidadas Covey. Solo aparecen comparativas de precios y artículos sin fecha o anteriores a la ventana. Nada de eso cuenta como novedad.
+      </div>
+    </section>
+
+    <section>
+      <span class="badge">Competidores</span>
+      <h2>Movimientos de la competencia</h2>
+      <p class="section-note">Renting, alquiler flexible y gestión de flotas · operaciones, resultados y cambios directivos</p>
+      <div class="empty">
+        <b>Sin movimientos de la competencia en la ventana.</b> Se han revisado las webs de Northgate, Alquiber, Petit Forestier y Fraikin España: la nota más reciente de Northgate es del 30.10, la de Alquiber y la de Petit Forestier del 21.10, y la web de Fraikin España no tiene notas fechadas. En prensa se han buscado compras, ventas, fusiones y entradas de fondos en el alquiler y renting de vehículos comerciales e industriales, en español, francés e inglés. Solo aparece la venta de Fraikin a Asterion, ya publicada en ediciones anteriores y sin novedades. Sigue abierta en Señales a seguir.
+      </div>
+    </section>
+
+    <section>
+      <span class="badge">Sector y mercado</span>
+      <h2>Se retrasa la venta de Lamberet</h2>
+      <p class="section-note">Oferta de vehículo comercial, carrozado frigorífico, matriculaciones e inversión en flota</p>
+      <div class="items">
+        <article class="item media">
+          <div class="item-rail"></div>
+          <div class="item-body">
+            <div class="meta">
+              <span class="chip media">Relevancia media</span>
+              <span class="chip">Actualizado</span>
+              <span>Lamberet · Schmitz Cargobull</span>
+              <span>·</span>
+              <span>Journal du Poids Lourd</span>
+              <span>·</span>
+              <span>30.11.2026</span>
+            </div>
+            <h3>El tribunal de Lyon decidirá el 22 de diciembre quién se queda con Lamberet, y admite ofertas hasta el 7</h3>
+            <p>El tribunal económico de Lyon estudiará las ofertas por Lamberet el 22 de diciembre. Ha retrasado la fecha porque lo han pedido los administradores judiciales. Se pueden presentar ofertas nuevas hasta el lunes 7 de diciembre a las 12:00, así que pueden aparecer más interesados. La de Schmitz Cargobull, conocida a mediados de noviembre, es una de ellas, pero el medio no dice quiénes son los demás. Lamberet está en concurso de acreedores desde el 2 de julio, sigue trabajando y no comentará las ofertas [01]. Lo nuevo respecto a la edición anterior es esta fecha: entonces se esperaba un punto de situación antes de que acabara noviembre. Según la autoridad de competencia francesa, Schmitz Cargobull quiere el control exclusivo de parte de los activos de Lamberet y de sus filiales Lamberet Deutschland, Lamberet Vehículos Frigoríficos y Kerstner [04].</p>
+            <p class="why"><b>Por qué importa · Flota y compras · Informar:</b> Lamberet fabrica carrocerías frigoríficas y su filial española está en la oferta de Schmitz Cargobull. Si Covey tiene vehículos o pedidos con carrocería Lamberet, quién se quede con la empresa decidirá quién da después la garantía y los recambios. Flota y compras: comprobar antes del 22.12 qué unidades de la flota y qué pedidos llevan carrocería Lamberet.</p>
+            <p class="src"><a href="https://journaldupoidslourd.com/constructeurs/reprise-de-lamberet-les-decisions-repoussees/">journaldupoidslourd.com →</a> · [01]</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <span class="badge">Regulación y normativa</span>
+      <h2>Marco regulatorio</h2>
+      <p class="section-note">ZBE, transporte de mercancías, ATP frigorífico, fiscalidad del renting y ayudas</p>
+      <div class="items">
+        <article class="item contexto">
+          <div class="item-rail"></div>
+          <div class="item-body">
+            <div class="meta">
+              <span class="chip contexto">Relevancia contexto</span>
+              <span class="chip">Nuevo</span>
+              <span>Restricciones de tráfico en Europa</span>
+              <span>·</span>
+              <span>trans.info</span>
+              <span>·</span>
+              <span>01.12.2026</span>
+            </div>
+            <h3>Calendario de prohibiciones a camiones en Europa por Navidad: del 8 de diciembre al 2 de enero</h3>
+            <p>trans.info ha publicado las prohibiciones de circular por los festivos de Navidad en varios países europeos. En la mayoría afectan a los camiones de más de 7,5 t. En Austria el 8 de diciembre también afectan a los conjuntos en los que la cabeza tractora o el remolque pasan de 3,5 t. En Suiza el 25 y el 26 de diciembre afectan a todos los vehículos de más de 3,5 t, y en Eslovaquia a los de más de 3,5 t con remolque en autopistas, autovías y carreteras de primer orden. Hay restricciones en distintos países el 8, 24, 25, 26 y 31 de diciembre y el 1 y 2 de enero. Hungría deja circular en fines de semana y festivos a los camiones Euro 3 o superiores en transporte internacional entre el 4 de noviembre y el 1 de marzo. El artículo no recoge las restricciones de España [02].</p>
+            <p class="why"><b>Por qué importa · Operaciones · Contexto:</b> solo afecta a los clientes que crucen esos países en camión o en vehículo de más de 3,5 t, no al reparto con furgoneta en España. Operaciones: tenerlo a mano si un cliente que alquila un industrial para un viaje internacional pregunta por esas fechas.</p>
+            <p class="src"><a href="https://trans.info/es/calendario-de-prohibiciones-a-camiones-en-navidad-2026-517611">trans.info →</a> · [02]</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <span class="badge">Señales a seguir</span>
+      <h2>Qué vigilar los próximos días</h2>
+      <ul class="watch">
+        <li>
+          <span class="when">Abierta desde 19.10 · cierre previsto 1T 2027</span>
+          <div><b>Venta de Fraikin a Asterion.</b> El acuerdo depende de la autorización de las autoridades de competencia y de la información y consulta a los empleados. La fuente prevé el cierre en el primer trimestre de 2027, aunque también dice que Asterion podría tomar el control en el primer semestre [03]. Dirección: seguir si se publica la firma, el cierre o la autorización de competencia.</div>
+        </li>
+        <li>
+          <span class="when">Abierta desde 23.11 · 07.12, 10.12 y 22.12</span>
+          <div><b>Venta de Lamberet.</b> Hay de plazo hasta el 7.12 para presentar ofertas y la autoridad de competencia francesa admite observaciones sobre la de Schmitz Cargobull hasta el 10.12 [04]. El tribunal de Lyon decidirá el 22.12 [01]. Flota y compras: seguir quién se queda con la filial española Lamberet Vehículos Frigoríficos.</div>
+        </li>
+        <li>
+          <span class="when">Hasta el 31.12</span>
+          <div><b>Plan Auto+ para empresas.</b> Según cálculos de Arval publicados el 19.11, a las empresas privadas les quedaban unos 7 millones de euros. Se puede pedir la ayuda hasta el 31.12 a las 14:00 o hasta que se acabe el dinero. Son hasta 12.000 euros por vehículo comercial N1, con un máximo de 10 vehículos por empresa [05]. Flota y compras: si Covey va a pedir la ayuda, confirmar en el portal del programa si quedan fondos.</div>
+        </li>
+        <li>
+          <span class="when">Abierta desde 19.11 · 23-24.12</span>
+          <div><b>Huelga de conductores profesionales.</b> CCOO mantiene la huelga en el transporte por carretera, de mercancías y de viajeros, el 23 y el 24 de diciembre. La convoca por el retraso de los coeficientes reductores para la jubilación anticipada. La mediación en el SIMA terminó sin acuerdo, y el sindicato pide al Ministerio de Seguridad Social que publique antes del 20.12 los informes que necesita [06]. Operaciones: seguir si se desconvoca antes de planificar la demanda de esos días.</div>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <span class="badge">Fuentes</span>
+      <h2>Consultado hoy</h2>
+      <p class="section-note">Citadas en el informe · el número es el que aparece en cada ítem</p>
+      <ol class="sources">
+        <li><span>01</span><a href="https://journaldupoidslourd.com/constructeurs/reprise-de-lamberet-les-decisions-repoussees/">Journal du Poids Lourd — Reprise de Lamberet : les décisions repoussées (30.11.2026)</a></li>
+        <li><span>02</span><a href="https://trans.info/es/calendario-de-prohibiciones-a-camiones-en-navidad-2026-517611">trans.info — Calendario de prohibiciones a camiones en Navidad 2026 (01.12.2026)</a></li>
+        <li><span>03</span><a href="https://journalauto.com/journal-des-flottes/fraikin-sur-le-point-detre-vendu-a-un-fonds-espagnol/">Journal des Flottes — Fraikin sur le point d'être vendu à un fonds espagnol (13.10.2026)</a></li>
+        <li><span>04</span><a href="https://journalauto.com/constructeurs/lamberet-pourrait-etre-repris-par-schmitz-cargobull/">Journal de l'Automobile — Lamberet pourrait être repris par Schmitz Cargobull (20.11.2026)</a></li>
+        <li><span>05</span><a href="https://fleetpeople.es/las-empresas-aun-pueden-pedir-siete-millones-del-plan-auto-para-electrificar-sus-flotas/">Fleet People — Las empresas aún pueden pedir siete millones del Plan Auto+ para electrificar sus flotas (19.11.2026, actualizado 20.11.2026)</a></li>
+        <li><span>06</span><a href="https://www.infobae.com/espana/agencias/2026/11/18/ccoo-sigue-con-huelga-transporte-por-carretera-23-y-24-de-diciembre-tras-fracaso-mediacion/">Infobae (EFE) — CCOO sigue con huelga transporte por carretera 23 y 24 de diciembre tras fracaso mediación (18.11.2026)</a></li>
+      </ol>
+      <p class="section-note">Revisadas sin novedad en la ventana</p>
+      <ul class="sources">
+        <li><span>—</span><a href="https://www.northgate.es/sobre-nosotros/actualidad">Northgate Renting Flexible — actualidad</a></li>
+        <li><span>—</span><a href="https://corporate.alquiber.es/en/sobre-alquiber/actualidad-alquiber/">Alquiber — actualidad corporativa</a></li>
+        <li><span>—</span><a href="https://www.petitforestier.com/es-es/">Petit Forestier España — web corporativa</a></li>
+        <li><span>—</span><a href="https://www.fraikin.es/">Fraikin España — web corporativa</a></li>
+        <li><span>—</span><a href="https://ae-renting.es/">AER — Asociación Española de Renting de Vehículos</a></li>
+        <li><span>—</span><a href="https://fleetpeople.es/">Fleet People — portada</a></li>
+        <li><span>—</span><a href="https://renting-automocion.com/">Renting Automoción — portada</a></li>
+        <li><span>—</span><a href="https://journalauto.com/journal-des-flottes/">Journal des Flottes — portada</a></li>
+      </ul>
+    </section>
+
+    <p class="method">
+      <b>Método.</b> Edición completa del 01.12.2026, con ventana desde la edición anterior del 30.11.2026 (07:07 CET) hasta hoy a las 07:07 CET.
+    </p>
+
+  </main>
+
+  <footer>
+    <span class="mark">COVEY</span>
+    <span>Noticias recientes · Edición 01.12.2026</span>
+  </footer>
+
+</div>
+
+<script id="covey-nav" src="../../../nav.js" data-fecha="2026-12-01" defer></script>
+</body>
+</html>
