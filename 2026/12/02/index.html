@@ -1,0 +1,778 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noticias Relevantes · Covey · 02.12.2026</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+
+<style>
+  :root {
+    color-scheme: light;
+
+    --navy:        #1E2761;
+    --navy-deep:   #0F1740;
+    --navy-mid:    #2A3370;
+    --navy-light:  #3D4FA0;
+    --orange:      #F5A623;
+    --ink:         #171C33;
+    --body:        #4C566B;
+    --muted:       #7B8598;
+    --hairline:    #DCE1EA;
+    --surface:     #FFFFFF;
+    --surface-alt: #F3F5FA;
+    --ground:      #EBEEF4;
+    --brick:       #A93B2C;
+
+    --f-display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+    --f-body:    "Source Serif 4", Georgia, "Times New Roman", serif;
+    --f-data:    "IBM Plex Mono", "SFMono-Regular", Consolas, monospace;
+
+    --measure: 68ch;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --navy:        #8FA0E8;
+      --navy-deep:   #0B1030;
+      --navy-mid:    #A9B6EE;
+      --navy-light:  #7A8CD8;
+      --orange:      #F7B54A;
+      --ink:         #E8ECF7;
+      --body:        #B3BCD2;
+      --muted:       #8A94AC;
+      --hairline:    #2A3159;
+      --surface:     #141A38;
+      --surface-alt: #1A2145;
+      --ground:      #0B1030;
+      --brick:       #E08375;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --navy:        #8FA0E8;
+    --navy-deep:   #0B1030;
+    --navy-mid:    #A9B6EE;
+    --navy-light:  #7A8CD8;
+    --orange:      #F7B54A;
+    --ink:         #E8ECF7;
+    --body:        #B3BCD2;
+    --muted:       #8A94AC;
+    --hairline:    #2A3159;
+    --surface:     #141A38;
+    --surface-alt: #1A2145;
+    --ground:      #0B1030;
+    --brick:       #E08375;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    background: var(--ground);
+    color: var(--body);
+    font-family: var(--f-body);
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  img { max-width: 100%; }
+
+  .sheet {
+    max-width: 860px;
+    margin: 0 auto;
+    background: var(--surface);
+    min-height: 100vh;
+  }
+
+  /* ---------- Masthead ---------- */
+
+  .masthead {
+    background: var(--navy-deep);
+    color: #fff;
+    padding: 34px 44px 26px;
+  }
+
+  .masthead-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px 24px;
+  }
+
+  .wordmark {
+    font-family: var(--f-display);
+    font-weight: 800;
+    font-size: 26px;
+    letter-spacing: 0.10em;
+    color: #fff;
+    line-height: 1;
+  }
+
+  .wordmark span {
+    display: block;
+    font-family: var(--f-data);
+    font-size: 10px;
+    font-weight: 400;
+    letter-spacing: 0.16em;
+    color: rgba(255,255,255,0.62);
+    margin-top: 7px;
+  }
+
+  .edition {
+    font-family: var(--f-data);
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-align: right;
+    color: rgba(255,255,255,0.72);
+  }
+
+  .edition strong {
+    display: block;
+    font-weight: 500;
+    color: #fff;
+    font-size: 12px;
+    margin-bottom: 3px;
+  }
+
+  .masthead h1 {
+    font-family: var(--f-display);
+    font-weight: 700;
+    font-size: clamp(28px, 5vw, 40px);
+    line-height: 1.08;
+    letter-spacing: -0.015em;
+    color: #fff;
+    margin: 26px 0 8px;
+    text-wrap: balance;
+  }
+
+  .masthead p {
+    margin: 0;
+    max-width: 56ch;
+    font-size: 15px;
+    color: rgba(255,255,255,0.74);
+  }
+
+  .rule-accent {
+    height: 5px;
+    background: var(--orange);
+  }
+
+  /* ---------- Page body ---------- */
+
+  main {
+    padding: 0 44px 8px;
+  }
+
+  section {
+    padding: 34px 0;
+    border-top: 1px solid var(--hairline);
+  }
+
+  section:first-of-type { border-top: 0; }
+
+  .badge {
+    display: inline-block;
+    font-family: var(--f-data);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #fff;
+    background: var(--navy-deep);
+    padding: 4px 9px;
+    border-radius: 2px;
+  }
+
+  :root[data-theme="dark"] .badge,
+  :root:not([data-theme="light"]) .badge { color: #fff; }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .badge {
+      background: var(--navy-light);
+      color: #0B1030;
+    }
+  }
+
+  :root[data-theme="dark"] .badge {
+    background: var(--navy-light);
+    color: #0B1030;
+  }
+
+  h2 {
+    font-family: var(--f-display);
+    font-weight: 700;
+    font-size: 23px;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+    margin: 14px 0 4px;
+    text-wrap: balance;
+  }
+
+  .section-note {
+    font-family: var(--f-data);
+    font-size: 11.5px;
+    color: var(--muted);
+    margin: 0 0 22px;
+    letter-spacing: 0.02em;
+  }
+
+  /* ---------- Executive summary ---------- */
+
+  .exec {
+    background: var(--surface-alt);
+    padding: 28px 30px;
+    margin: 0 0 4px;
+    border-left: 5px solid var(--orange);
+  }
+
+  .exec h2 { margin-top: 10px; }
+
+  .exec .section-note { margin: 0; }
+
+  .exec ol {
+    list-style: none;
+    margin: 18px 0 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    counter-reset: keyline;
+  }
+
+  /* Sangría colgante robusta: no usar grid aquí. Un nodo de texto suelto
+     dentro del <li> se convertiría en una celda propia y saldría en vertical. */
+  .exec li {
+    position: relative;
+    padding-left: 38px;
+    max-width: var(--measure);
+    counter-increment: keyline;
+  }
+
+  .exec li::before {
+    content: counter(keyline, decimal-leading-zero);
+    position: absolute;
+    left: 0;
+    top: 0;
+    line-height: 1.6;
+    font-family: var(--f-data);
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--navy);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .exec li b {
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  /* ---------- Items ---------- */
+
+  .items {
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+  }
+
+  .item {
+    display: grid;
+    grid-template-columns: 3px 1fr;
+    gap: 0 18px;
+  }
+
+  .item-rail { background: var(--hairline); border-radius: 2px; }
+  .item.alta    .item-rail { background: var(--navy); }
+  .item.media   .item-rail { background: var(--navy-light); }
+  .item.contexto .item-rail { background: var(--hairline); }
+
+  .item-body { min-width: 0; }
+
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 10px;
+    font-family: var(--f-data);
+    font-size: 11px;
+    letter-spacing: 0.04em;
+    color: var(--muted);
+    text-transform: uppercase;
+  }
+
+  .chip {
+    border: 1px solid currentColor;
+    border-radius: 2px;
+    padding: 1px 6px;
+    font-size: 9.5px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+  }
+
+  .chip.alta     { color: var(--brick); }
+  .chip.media    { color: var(--navy-light); }
+  .chip.contexto { color: var(--muted); }
+
+  .item h3 {
+    font-family: var(--f-display);
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 1.3;
+    color: var(--ink);
+    margin: 9px 0 8px;
+    max-width: var(--measure);
+    text-wrap: balance;
+  }
+
+  .item p {
+    margin: 0 0 10px;
+    max-width: var(--measure);
+  }
+
+  .why {
+    font-family: var(--f-display);
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--ink);
+    max-width: var(--measure);
+    padding-left: 14px;
+    border-left: 2px solid var(--orange);
+    margin: 0 0 10px;
+  }
+
+  .why b {
+    font-weight: 600;
+    letter-spacing: 0.02em;
+  }
+
+  .src {
+    font-family: var(--f-data);
+    font-size: 11px;
+    letter-spacing: 0.02em;
+  }
+
+  a {
+    color: var(--navy);
+    text-decoration-color: var(--hairline);
+    text-underline-offset: 3px;
+  }
+
+  a:hover { text-decoration-color: var(--orange); }
+  a:focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; }
+
+  /* ---------- Stats ---------- */
+
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1px;
+    background: var(--hairline);
+    border-block: 1px solid var(--hairline);
+    margin: 0 0 26px;
+  }
+
+  .stat {
+    background: var(--surface);
+    padding: 18px 16px 16px;
+  }
+
+  .stat .n {
+    font-family: var(--f-display);
+    font-weight: 700;
+    font-size: 27px;
+    line-height: 1;
+    color: var(--navy);
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.02em;
+  }
+
+  .stat .d {
+    font-family: var(--f-data);
+    font-size: 10.5px;
+    color: var(--muted);
+    letter-spacing: 0.04em;
+    line-height: 1.45;
+    margin-top: 8px;
+    text-transform: uppercase;
+  }
+
+  /* ---------- Empty state ---------- */
+
+  .empty {
+    font-family: var(--f-data);
+    font-size: 12.5px;
+    color: var(--muted);
+    background: var(--surface-alt);
+    padding: 16px 18px;
+    border-left: 3px solid var(--hairline);
+    letter-spacing: 0.01em;
+  }
+
+  .empty b { color: var(--ink); font-weight: 600; }
+
+  /* ---------- Watchlist ---------- */
+
+  .watch {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  /* Columna fija para que la etiqueta temporal alinee en todas las filas. */
+  .watch li {
+    display: grid;
+    grid-template-columns: 132px 1fr;
+    gap: 14px;
+    align-items: baseline;
+    max-width: calc(var(--measure) + 146px);
+  }
+
+  .watch .when {
+    font-family: var(--f-data);
+    font-size: 10.5px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    line-height: 1.5;
+    text-transform: uppercase;
+    color: var(--orange);
+  }
+
+  .watch b { color: var(--ink); font-weight: 600; }
+
+  /* ---------- Sources ---------- */
+
+  .sources {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    font-family: var(--f-data);
+    font-size: 12px;
+  }
+
+  .sources li {
+    display: grid;
+    grid-template-columns: 22px 1fr;
+    gap: 8px;
+    color: var(--muted);
+  }
+
+  .sources span { font-variant-numeric: tabular-nums; }
+
+  .sources + .section-note { margin-top: 26px; }
+
+  /* ---------- Method + footer ---------- */
+
+  .method {
+    font-family: var(--f-data);
+    font-size: 11px;
+    line-height: 1.7;
+    color: var(--muted);
+    padding: 24px 0 30px;
+    border-top: 1px solid var(--hairline);
+    max-width: 74ch;
+  }
+
+  footer {
+    background: var(--navy-deep);
+    color: rgba(255,255,255,0.6);
+    padding: 16px 44px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    justify-content: space-between;
+    align-items: center;
+    font-family: var(--f-data);
+    font-size: 10.5px;
+    letter-spacing: 0.08em;
+  }
+
+  footer .mark {
+    font-family: var(--f-display);
+    font-weight: 800;
+    font-size: 12px;
+    letter-spacing: 0.16em;
+    color: #fff;
+  }
+
+  @media (max-width: 620px) {
+    .masthead, main, footer { padding-inline: 24px; }
+    .exec { padding: 22px 20px; }
+    .stats { grid-template-columns: 1fr; }
+    .edition { text-align: left; }
+  }
+
+  @media print {
+    body { background: #fff; }
+    .sheet { max-width: none; }
+    section { break-inside: avoid; }
+    .item { break-inside: avoid; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; transition: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<div class="sheet">
+
+  <header class="masthead">
+    <div class="masthead-top">
+      <div class="wordmark">COVEY<span>NOTICIAS RECIENTES</span></div>
+      <div class="edition">
+        <strong>Edición 02.12.2026</strong>
+        Miércoles · Desde la edición del 01.12<br>Actualizado 07:11 CET
+      </div>
+    </div>
+    <h1>Sin operaciones nuevas en la competencia; los comerciales ligeros suben un 13,7 % en noviembre, pero los que compran los alquiladores caen un 13,4 %</h1>
+    <p>Informe diario de menciones, competidores, mercado y regulación para el alquiler y renting de vehículos industriales en España.</p>
+  </header>
+  <div class="rule-accent"></div>
+
+  <main>
+
+    <!-- ===== 1. RESUMEN EJECUTIVO (1-5 puntos) ===== -->
+    <section class="exec">
+      <span class="badge">Resumen ejecutivo</span>
+      <h2>Lo que necesitas saber hoy</h2>
+      <p class="section-note">Nuevas 4 · Actualizadas 0 · Menciones 0 · Competencia 0 · Sector 3 · Regulación 1</p>
+      <ol>
+        <li><div><b>No hay operaciones corporativas nuevas en la competencia entre ayer y hoy.</b> Se ha buscado en español, francés e inglés y en la prensa especializada de España y Francia. La venta de Fraikin a Asterion sigue pendiente de la autorización de competencia y de la consulta a los empleados, con cierre previsto en el primer trimestre de 2027 [06].</div></li>
+        <li><div><b>Las matriculaciones de comerciales ligeros suben un 13,7 % en noviembre, hasta 16.821, pero las de los alquiladores caen un 13,4 %, hasta 1.639.</b> Crecen las de empresas (12.304, +19,4 %) y autónomos (2.878, +10,8 %). En lo que va de año se han matriculado 179.992 comerciales ligeros, un 6,1 % más, según ANFAC [01].</div></li>
+        <li><div><b>El renting matricula 31.975 vehículos en noviembre, un 8,94 % más.</b> Lleva 343.634 en el año (+8,08 %) y le faltan 7.656 para igualar el récord de 2025, según datos de MSI. La fuente no separa furgonetas ni comerciales [02].</div></li>
+        <li><div><b>Las Palmas de Gran Canaria licita en renting 78 vehículos por 3,75 millones.</b> Uno de los cuatro lotes son 13 furgones Combi L1H1 de tres plazas, por unos 765.940 euros. El contrato dura dos años y se puede prorrogar otros dos [03].</div></li>
+        <li><div><b>Bruselas prolonga hasta el 30 de junio de 2027 el marco que permite a los Estados compensar el sobrecoste del combustible a las empresas de transporte.</b> España tiene un programa de 402 millones para transporte de mercancías y viajeros por carretera, pero tendría que renovarlo para seguir pagando en 2027 [05].</div></li>
+      </ol>
+    </section>
+
+    <!-- ===== 2. MENCIONES DE COVEY ===== -->
+    <section>
+      <span class="badge">Menciones de Covey</span>
+      <h2>Covey en los medios</h2>
+      <p class="section-note">Menciones externas en prensa, sectorial, notas de prensa y licitaciones · 01.12–02.12.2026</p>
+
+      <div class="empty">
+        <b>Sin menciones externas en la ventana.</b> Se ha buscado «Covey» junto a alquiler de furgonetas y furgonetas frigoríficas, descartando los resultados sobre Stephen Covey, FranklinCovey y personas apellidadas Covey. Solo aparecen comparativas de precios, reseñas y artículos sin fecha o anteriores a la ventana. Nada de eso cuenta como novedad.
+      </div>
+    </section>
+
+    <!-- ===== 3. COMPETIDORES ===== -->
+    <section>
+      <span class="badge">Competidores</span>
+      <h2>Movimientos de la competencia</h2>
+      <p class="section-note">Renting, alquiler flexible y gestión de flotas · operaciones, resultados y cambios directivos</p>
+
+      <div class="empty">
+        <b>Sin movimientos de la competencia en la ventana.</b> Se han revisado las webs de Northgate, Alquiber, Petit Forestier y Fraikin España: la nota más reciente de Northgate es del 30.10, la de Alquiber y la de Petit Forestier del 21.10, y la de Fraikin España del 25.11 (se recoge abajo como contexto). En prensa se han buscado compras, ventas, fusiones y entradas de fondos en el alquiler y renting de vehículos comerciales e industriales, en español, francés e inglés. Solo aparece la venta de Fraikin a Asterion, ya publicada en ediciones anteriores y sin novedades. Sigue abierta en Señales a seguir.
+      </div>
+
+      <div class="items">
+        <article class="item contexto">
+          <div class="item-rail"></div>
+          <div class="item-body">
+            <div class="meta">
+              <span class="chip contexto">Contexto vigente</span>
+              <span>Fraikin</span>
+              <span>·</span>
+              <span>Sala de prensa de Fraikin España</span>
+              <span>·</span>
+              <span>Publicado 25.11.2026 — fuera de ventana</span>
+            </div>
+            <h3>Fraikin lanza neXa, una plataforma para que sus clientes gestionen toda la flota en un solo sitio</h3>
+            <p>Fraikin ha presentado neXa, una plataforma digital para sus clientes de vehículos industriales desarrollada en su Fraikin Innovation Hub. Permite consultar la ubicación y las especificaciones de cada vehículo, el plan de mantenimiento, las revisiones e inspecciones obligatorias, los vehículos en taller, el kilometraje, los contratos y las facturas, y el estado de los siniestros. También integra los vehículos eléctricos y de energías alternativas. La nota no da cifras de uso [04]. No había salido en ediciones anteriores.</p>
+            <p class="why"><b>Por qué importa · Comercial · Contexto:</b> Fraikin compite con Covey en alquiler de industriales y frigoríficos, y ahora ofrece a sus clientes un portal con mantenimiento, contratos, facturas y siniestros juntos. Comercial: tenerlo en cuenta si un cliente de flota compara el servicio digital de Covey con el de Fraikin.</p>
+            <p class="src"><a href="https://www.fraikin.es/es/newsroom-es/fraikin-lanza-nexa-toda-tu-flota-un-solo-clic">fraikin.es →</a> · [04]</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== 4. SECTOR Y MERCADO ===== -->
+    <section>
+      <span class="badge">Sector y mercado</span>
+      <h2>Suben los comerciales ligeros, bajan los de los alquiladores</h2>
+      <p class="section-note">Oferta de vehículo comercial, matriculaciones e inversión en flota</p>
+
+      <div class="stats">
+        <div class="stat">
+          <div class="n">16.821</div>
+          <div class="d">Comerciales ligeros matriculados en noviembre<br>+13,7 % · ANFAC [01]</div>
+        </div>
+        <div class="stat">
+          <div class="n">1.639</div>
+          <div class="d">Comerciales ligeros del canal alquilador en noviembre<br>−13,4 % · ANFAC [01]</div>
+        </div>
+        <div class="stat">
+          <div class="n">31.975</div>
+          <div class="d">Matriculaciones de renting en noviembre<br>+8,94 % · MSI vía Fleet People [02]</div>
+        </div>
+      </div>
+
+      <div class="items">
+
+        <article class="item alta">
+          <div class="item-rail"></div>
+          <div class="item-body">
+            <div class="meta">
+              <span class="chip alta">Relevancia alta</span>
+              <span class="chip">Nuevo</span>
+              <span>ANFAC</span>
+              <span>·</span>
+              <span>Nota de prensa de ANFAC</span>
+              <span>·</span>
+              <span>01.12.2026</span>
+            </div>
+            <h3>Los comerciales ligeros suben un 13,7 % en noviembre, pero los alquiladores compran un 13,4 % menos</h3>
+            <p>En noviembre se matricularon 16.821 vehículos comerciales ligeros, un 13,7 % más que hace un año. En lo que va de año son 179.992, un 6,1 % más. Por canales, las empresas matricularon 12.304 (+19,4 %) y los autónomos 2.878 (+10,8 %), mientras que el canal alquilador bajó un 13,4 %, hasta 1.639. En turismos pasa lo contrario: los alquiladores matricularon 7.795, un 48,7 % más. Los industriales subieron un 6 %, hasta 3.117. La nota no separa furgonetas y furgones [01].</p>
+            <p class="why"><b>Por qué importa · Flota y compras · Informar:</b> el canal alquilador es el de las empresas de alquiler como Covey. Las empresas compran más comerciales ligeros en propiedad y los alquiladores, menos. Flota y compras: comparar las altas de furgonetas de Covey en noviembre con esa caída del 13,4 % del canal.</p>
+            <p class="src"><a href="https://anfac.com/las-ventas-de-turismos-siguen-en-auge-y-vuelven-a-superar-las-100-000-unidades-en-noviembre/">anfac.com →</a> · [01]</p>
+          </div>
+        </article>
+
+        <article class="item media">
+          <div class="item-rail"></div>
+          <div class="item-body">
+            <div class="meta">
+              <span class="chip media">Relevancia media</span>
+              <span class="chip">Nuevo</span>
+              <span>MSI</span>
+              <span>·</span>
+              <span>Fleet People</span>
+              <span>·</span>
+              <span>01.12.2026</span>
+            </div>
+            <h3>El renting matricula 31.975 vehículos en noviembre, un 8,94 % más, y va camino de otro récord</h3>
+            <p>Las empresas de renting matricularon 31.975 vehículos en noviembre, frente a 29.351 un año antes (+8,94 %), según datos de la consultora MSI. En el canal empresas fueron 28.930 (+4,99 %). En lo que va de año suman 343.634 (+8,08 %), y les faltan 7.656 para igualar las 351.290 de todo 2025, así que el medio prevé un nuevo récord. Renault fue la marca más matriculada del mes, con 3.597. La fuente no da datos de furgonetas ni de comerciales [02].</p>
+            <p class="why"><b>Por qué importa · Dirección · Contexto:</b> el renting sigue creciendo más que el mercado y los grandes operadores siguen ampliando flota. Son datos de MSI, no de la AER. Dirección: cuando la AER publique su dato de noviembre, comprobar si separa furgonetas antes de usarlo como referencia.</p>
+            <p class="src"><a href="https://fleetpeople.es/las-matriculaciones-de-renting-crecen-un-89-en-noviembre-con-31-975-unidades/">fleetpeople.es →</a> · [02]</p>
+          </div>
+        </article>
+
+        <article class="item media">
+          <div class="item-rail"></div>
+          <div class="item-body">
+            <div class="meta">
+              <span class="chip media">Relevancia media</span>
+              <span class="chip">Nuevo</span>
+              <span>Ayuntamiento de Las Palmas de Gran Canaria</span>
+              <span>·</span>
+              <span>Fleet People</span>
+              <span>·</span>
+              <span>01.12.2026</span>
+            </div>
+            <h3>Las Palmas de Gran Canaria licita en renting 78 vehículos por 3,75 millones, con un lote de 13 furgones</h3>
+            <p>El Ayuntamiento de Las Palmas de Gran Canaria ha sacado un acuerdo marco de renting para 78 turismos y furgones, con un valor estimado de 3,75 millones de euros. Tiene cuatro lotes, puede adjudicar cada uno a varias empresas y decide solo por precio. El lote 3 son 13 furgones Combi L1H1 de tres plazas, por unos 765.940 euros, en versiones híbrida enchufable y diésel. El contrato dura dos años, prorrogables otros dos, con entre 12.000 y 30.000 km al año sin penalización. El medio no da el plazo de presentación de ofertas [03].</p>
+            <p class="why"><b>Por qué importa · Comercial · Informar:</b> es renting a dos o cuatro años, no alquiler flexible, y en Canarias. Comercial: si Covey se presenta a licitaciones de renting, consultar el plazo y los pliegos del lote 3 en la Plataforma de Contratación del Sector Público.</p>
+            <p class="src"><a href="https://fleetpeople.es/las-palmas-licita-el-renting-de-78-vehiculos-oficiales-por-375-millones/">fleetpeople.es →</a> · [03]</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== 5. REGULACIÓN Y NORMATIVA ===== -->
+    <section>
+      <span class="badge">Regulación y normativa</span>
+      <h2>Marco regulatorio</h2>
+      <p class="section-note">ZBE, transporte de mercancías, ATP frigorífico, fiscalidad del renting y ayudas</p>
+
+      <div class="items">
+        <article class="item contexto">
+          <div class="item-rail"></div>
+          <div class="item-body">
+            <div class="meta">
+              <span class="chip contexto">Relevancia contexto</span>
+              <span class="chip">Nuevo</span>
+              <span>Comisión Europea</span>
+              <span>·</span>
+              <span>trans.info</span>
+              <span>·</span>
+              <span>01.12.2026</span>
+            </div>
+            <h3>Bruselas permite seguir compensando el sobrecoste del combustible a las empresas de transporte hasta el 30 de junio de 2027</h3>
+            <p>La Comisión Europea ha prolongado hasta el 30 de junio de 2027 el marco temporal de ayudas de Estado por la crisis de Oriente Medio. Los Estados pueden seguir compensando hasta el 70 % del sobrecoste del combustible a las empresas de transporte por carretera, ferrocarril y vías navegables. En la vía simplificada hay un nuevo tope de 50.000 euros por empresa para enero-junio de 2027, además del de 2026. La prórroga no renueva sola los programas nacionales: España tiene uno de 402 millones para transporte de mercancías y viajeros por carretera, que tendría que renovar para pagar en 2027 [05].</p>
+            <p class="why"><b>Por qué importa · Comercial · Contexto:</b> la ayuda es para las empresas de transporte, no para las de alquiler, así que afecta a Covey solo a través de sus clientes transportistas y si España renueva su programa. Comercial: si un cliente transportista pregunta, la ayuda depende de una nueva convocatoria española, que aún no existe.</p>
+            <p class="src"><a href="https://trans.info/es/bruselas-prolonga-las-ayudas-al-combustible-y-fija-un-limite-para-2027-517802">trans.info →</a> · [05]</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== 6. SEÑALES A SEGUIR (2-4) ===== -->
+    <section>
+      <span class="badge">Señales a seguir</span>
+      <h2>Qué vigilar los próximos días</h2>
+      <ul class="watch">
+        <li>
+          <span class="when">Abierta desde 19.10 · cierre previsto 1T 2027</span>
+          <div><b>Venta de Fraikin a Asterion.</b> El acuerdo depende de la autorización de las autoridades de competencia y de la información y consulta a los empleados. La fuente prevé el cierre en el primer trimestre de 2027, aunque también dice que Asterion podría tomar el control en el primer semestre [06]. Dirección: seguir si se publica la firma, el cierre o la autorización de competencia.</div>
+        </li>
+        <li>
+          <span class="when">Abierta desde 23.11 · 07.12 y 22.12</span>
+          <div><b>Venta de Lamberet.</b> Hay de plazo hasta el lunes 7.12 a las 12:00 para presentar ofertas, y el tribunal de Lyon estudiará las propuestas el 22.12 [07]. Flota y compras: seguir quién se queda con el carrocero frigorífico y su filial española.</div>
+        </li>
+        <li>
+          <span class="when">Hasta el 31.12</span>
+          <div><b>Plan Auto+ para empresas.</b> Según cálculos de Arval publicados el 19.11, a las empresas privadas les quedaban unos 7 millones de euros. Se puede pedir la ayuda hasta el 31.12 a las 14:00 o hasta que se acabe el dinero. Son hasta 12.000 euros por vehículo comercial ligero, con un máximo de 10 vehículos por empresa [09]. Flota y compras: si Covey va a pedir la ayuda, confirmar en el portal del programa si quedan fondos.</div>
+        </li>
+        <li>
+          <span class="when">Abierta desde 19.11 · 23-24.12</span>
+          <div><b>Huelga de conductores profesionales.</b> CCOO mantiene la huelga en el transporte por carretera, de mercancías y de viajeros, el 23 y el 24 de diciembre, por el retraso de los coeficientes reductores para la jubilación anticipada. La mediación en el SIMA terminó sin acuerdo, y el sindicato pide al Ministerio de Seguridad Social que publique antes del 20.12 los informes que necesita [08]. Operaciones: seguir si se desconvoca antes de planificar la demanda de esos días.</div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ===== 7. FUENTES (citadas + revisadas sin novedad) ===== -->
+    <section>
+      <span class="badge">Fuentes</span>
+      <h2>Consultado hoy</h2>
+      <p class="section-note">Citadas en el informe · el número es el que aparece en cada ítem</p>
+      <ol class="sources">
+        <li><span>01</span><a href="https://anfac.com/las-ventas-de-turismos-siguen-en-auge-y-vuelven-a-superar-las-100-000-unidades-en-noviembre/">ANFAC — Las ventas de turismos siguen en auge y vuelven a superar las 100.000 unidades en noviembre (01.12.2026)</a></li>
+        <li><span>02</span><a href="https://fleetpeople.es/las-matriculaciones-de-renting-crecen-un-89-en-noviembre-con-31-975-unidades/">Fleet People — Las matriculaciones de renting crecen un 8,9% en noviembre, con 31.975 unidades (01.12.2026)</a></li>
+        <li><span>03</span><a href="https://fleetpeople.es/las-palmas-licita-el-renting-de-78-vehiculos-oficiales-por-375-millones/">Fleet People — Las Palmas licita el renting de 78 vehículos oficiales por 3,75 millones (01.12.2026)</a></li>
+        <li><span>04</span><a href="https://www.fraikin.es/es/newsroom-es/fraikin-lanza-nexa-toda-tu-flota-un-solo-clic">Fraikin España — Fraikin lanza neXa: toda tu flota, a un solo clic (25.11.2026)</a></li>
+        <li><span>05</span><a href="https://trans.info/es/bruselas-prolonga-las-ayudas-al-combustible-y-fija-un-limite-para-2027-517802">trans.info — Bruselas prolonga las ayudas al combustible y fija un límite para 2027 (01.12.2026)</a></li>
+        <li><span>06</span><a href="https://journalauto.com/journal-des-flottes/fraikin-sur-le-point-detre-vendu-a-un-fonds-espagnol/">Journal des Flottes — Fraikin sur le point d'être vendu à un fonds espagnol (13.10.2026)</a></li>
+        <li><span>07</span><a href="https://journaldupoidslourd.com/constructeurs/reprise-de-lamberet-les-decisions-repoussees/">Journal du Poids Lourd — Reprise de Lamberet : les décisions repoussées (30.11.2026)</a></li>
+        <li><span>08</span><a href="https://www.infobae.com/espana/agencias/2026/11/18/ccoo-sigue-con-huelga-transporte-por-carretera-23-y-24-de-diciembre-tras-fracaso-mediacion/">Infobae (EFE) — CCOO sigue con huelga transporte por carretera 23 y 24 de diciembre tras fracaso mediación (18.11.2026)</a></li>
+        <li><span>09</span><a href="https://fleetpeople.es/las-empresas-aun-pueden-pedir-siete-millones-del-plan-auto-para-electrificar-sus-flotas/">Fleet People — Las empresas aún pueden pedir siete millones del Plan Auto+ para electrificar sus flotas (19.11.2026, actualizado 20.11.2026)</a></li>
+      </ol>
+      <p class="section-note">Revisadas sin novedad en la ventana</p>
+      <ul class="sources">
+        <li><span>—</span><a href="https://www.northgate.es/sobre-nosotros/actualidad">Northgate Renting Flexible — actualidad</a></li>
+        <li><span>—</span><a href="https://corporate.alquiber.es/en/sobre-alquiber/actualidad-alquiber/">Alquiber — actualidad corporativa</a></li>
+        <li><span>—</span><a href="https://www.petitforestier.com/es-es/">Petit Forestier España — web corporativa</a></li>
+        <li><span>—</span><a href="https://www.fraikin.es/es/newsroom-es">Fraikin España — sala de prensa</a></li>
+        <li><span>—</span><a href="https://journalauto.com/journal-des-flottes/">Journal des Flottes — portada</a></li>
+      </ul>
+    </section>
+
+    <!-- ===== 8. MÉTODO ===== -->
+    <p class="method">
+      <b>Método.</b> Edición completa del 02.12.2026, con ventana desde la edición anterior del 01.12.2026 (07:07 CET) hasta hoy a las 07:11 CET.
+    </p>
+
+  </main>
+
+  <footer>
+    <span class="mark">COVEY</span>
+    <span>Noticias recientes · Edición 02.12.2026</span>
+  </footer>
+
+</div>
+
+<script id="covey-nav" src="../../../nav.js" data-fecha="2026-12-02" defer></script>
+</body>
+</html>
