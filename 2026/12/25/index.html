@@ -1,0 +1,720 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noticias Relevantes · Covey · 25.12.2026</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+
+<style>
+  :root {
+    color-scheme: light;
+
+    --navy:        #1E2761;
+    --navy-deep:   #0F1740;
+    --navy-mid:    #2A3370;
+    --navy-light:  #3D4FA0;
+    --orange:      #F5A623;
+    --ink:         #171C33;
+    --body:        #4C566B;
+    --muted:       #7B8598;
+    --hairline:    #DCE1EA;
+    --surface:     #FFFFFF;
+    --surface-alt: #F3F5FA;
+    --ground:      #EBEEF4;
+    --brick:       #A93B2C;
+
+    --f-display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+    --f-body:    "Source Serif 4", Georgia, "Times New Roman", serif;
+    --f-data:    "IBM Plex Mono", "SFMono-Regular", Consolas, monospace;
+
+    --measure: 68ch;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --navy:        #8FA0E8;
+      --navy-deep:   #0B1030;
+      --navy-mid:    #A9B6EE;
+      --navy-light:  #7A8CD8;
+      --orange:      #F7B54A;
+      --ink:         #E8ECF7;
+      --body:        #B3BCD2;
+      --muted:       #8A94AC;
+      --hairline:    #2A3159;
+      --surface:     #141A38;
+      --surface-alt: #1A2145;
+      --ground:      #0B1030;
+      --brick:       #E08375;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --navy:        #8FA0E8;
+    --navy-deep:   #0B1030;
+    --navy-mid:    #A9B6EE;
+    --navy-light:  #7A8CD8;
+    --orange:      #F7B54A;
+    --ink:         #E8ECF7;
+    --body:        #B3BCD2;
+    --muted:       #8A94AC;
+    --hairline:    #2A3159;
+    --surface:     #141A38;
+    --surface-alt: #1A2145;
+    --ground:      #0B1030;
+    --brick:       #E08375;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    background: var(--ground);
+    color: var(--body);
+    font-family: var(--f-body);
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  img { max-width: 100%; }
+
+  .sheet {
+    max-width: 860px;
+    margin: 0 auto;
+    background: var(--surface);
+    min-height: 100vh;
+  }
+
+  /* ---------- Masthead ---------- */
+
+  .masthead {
+    background: var(--navy-deep);
+    color: #fff;
+    padding: 34px 44px 26px;
+  }
+
+  .masthead-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px 24px;
+  }
+
+  .wordmark {
+    font-family: var(--f-display);
+    font-weight: 800;
+    font-size: 26px;
+    letter-spacing: 0.10em;
+    color: #fff;
+    line-height: 1;
+  }
+
+  .wordmark span {
+    display: block;
+    font-family: var(--f-data);
+    font-size: 10px;
+    font-weight: 400;
+    letter-spacing: 0.16em;
+    color: rgba(255,255,255,0.62);
+    margin-top: 7px;
+  }
+
+  .edition {
+    font-family: var(--f-data);
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-align: right;
+    color: rgba(255,255,255,0.72);
+  }
+
+  .edition strong {
+    display: block;
+    font-weight: 500;
+    color: #fff;
+    font-size: 12px;
+    margin-bottom: 3px;
+  }
+
+  .masthead h1 {
+    font-family: var(--f-display);
+    font-weight: 700;
+    font-size: clamp(28px, 5vw, 40px);
+    line-height: 1.08;
+    letter-spacing: -0.015em;
+    color: #fff;
+    margin: 26px 0 8px;
+    text-wrap: balance;
+  }
+
+  .masthead p {
+    margin: 0;
+    max-width: 56ch;
+    font-size: 15px;
+    color: rgba(255,255,255,0.74);
+  }
+
+  .rule-accent {
+    height: 5px;
+    background: var(--orange);
+  }
+
+  /* ---------- Page body ---------- */
+
+  main {
+    padding: 0 44px 8px;
+  }
+
+  section {
+    padding: 34px 0;
+    border-top: 1px solid var(--hairline);
+  }
+
+  section:first-of-type { border-top: 0; }
+
+  .badge {
+    display: inline-block;
+    font-family: var(--f-data);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #fff;
+    background: var(--navy-deep);
+    padding: 4px 9px;
+    border-radius: 2px;
+  }
+
+  :root[data-theme="dark"] .badge,
+  :root:not([data-theme="light"]) .badge { color: #fff; }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .badge {
+      background: var(--navy-light);
+      color: #0B1030;
+    }
+  }
+
+  :root[data-theme="dark"] .badge {
+    background: var(--navy-light);
+    color: #0B1030;
+  }
+
+  h2 {
+    font-family: var(--f-display);
+    font-weight: 700;
+    font-size: 23px;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+    margin: 14px 0 4px;
+    text-wrap: balance;
+  }
+
+  .section-note {
+    font-family: var(--f-data);
+    font-size: 11.5px;
+    color: var(--muted);
+    margin: 0 0 22px;
+    letter-spacing: 0.02em;
+  }
+
+  /* ---------- Executive summary ---------- */
+
+  .exec {
+    background: var(--surface-alt);
+    padding: 28px 30px;
+    margin: 0 0 4px;
+    border-left: 5px solid var(--orange);
+  }
+
+  .exec h2 { margin-top: 10px; }
+
+  .exec .section-note { margin: 0; }
+
+  .exec ol {
+    list-style: none;
+    margin: 18px 0 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    counter-reset: keyline;
+  }
+
+  /* Sangría colgante robusta: no usar grid aquí. Un nodo de texto suelto
+     dentro del <li> se convertiría en una celda propia y saldría en vertical. */
+  .exec li {
+    position: relative;
+    padding-left: 38px;
+    max-width: var(--measure);
+    counter-increment: keyline;
+  }
+
+  .exec li::before {
+    content: counter(keyline, decimal-leading-zero);
+    position: absolute;
+    left: 0;
+    top: 0;
+    line-height: 1.6;
+    font-family: var(--f-data);
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--navy);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .exec li b {
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  /* ---------- Items ---------- */
+
+  .items {
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+  }
+
+  .item {
+    display: grid;
+    grid-template-columns: 3px 1fr;
+    gap: 0 18px;
+  }
+
+  .item-rail { background: var(--hairline); border-radius: 2px; }
+  .item.alta    .item-rail { background: var(--navy); }
+  .item.media   .item-rail { background: var(--navy-light); }
+  .item.contexto .item-rail { background: var(--hairline); }
+
+  .item-body { min-width: 0; }
+
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 10px;
+    font-family: var(--f-data);
+    font-size: 11px;
+    letter-spacing: 0.04em;
+    color: var(--muted);
+    text-transform: uppercase;
+  }
+
+  .chip {
+    border: 1px solid currentColor;
+    border-radius: 2px;
+    padding: 1px 6px;
+    font-size: 9.5px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+  }
+
+  .chip.alta     { color: var(--brick); }
+  .chip.media    { color: var(--navy-light); }
+  .chip.contexto { color: var(--muted); }
+
+  .item h3 {
+    font-family: var(--f-display);
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 1.3;
+    color: var(--ink);
+    margin: 9px 0 8px;
+    max-width: var(--measure);
+    text-wrap: balance;
+  }
+
+  .item p {
+    margin: 0 0 10px;
+    max-width: var(--measure);
+  }
+
+  .why {
+    font-family: var(--f-display);
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--ink);
+    max-width: var(--measure);
+    padding-left: 14px;
+    border-left: 2px solid var(--orange);
+    margin: 0 0 10px;
+  }
+
+  .why b {
+    font-weight: 600;
+    letter-spacing: 0.02em;
+  }
+
+  .src {
+    font-family: var(--f-data);
+    font-size: 11px;
+    letter-spacing: 0.02em;
+  }
+
+  a {
+    color: var(--navy);
+    text-decoration-color: var(--hairline);
+    text-underline-offset: 3px;
+  }
+
+  a:hover { text-decoration-color: var(--orange); }
+  a:focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; }
+
+  /* ---------- Stats ---------- */
+
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1px;
+    background: var(--hairline);
+    border-block: 1px solid var(--hairline);
+    margin: 0 0 26px;
+  }
+
+  .stat {
+    background: var(--surface);
+    padding: 18px 16px 16px;
+  }
+
+  .stat .n {
+    font-family: var(--f-display);
+    font-weight: 700;
+    font-size: 27px;
+    line-height: 1;
+    color: var(--navy);
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.02em;
+  }
+
+  .stat .d {
+    font-family: var(--f-data);
+    font-size: 10.5px;
+    color: var(--muted);
+    letter-spacing: 0.04em;
+    line-height: 1.45;
+    margin-top: 8px;
+    text-transform: uppercase;
+  }
+
+  /* ---------- Empty state ---------- */
+
+  .empty {
+    font-family: var(--f-data);
+    font-size: 12.5px;
+    color: var(--muted);
+    background: var(--surface-alt);
+    padding: 16px 18px;
+    border-left: 3px solid var(--hairline);
+    letter-spacing: 0.01em;
+  }
+
+  .empty b { color: var(--ink); font-weight: 600; }
+
+  /* ---------- Watchlist ---------- */
+
+  .watch {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  /* Columna fija para que la etiqueta temporal alinee en todas las filas. */
+  .watch li {
+    display: grid;
+    grid-template-columns: 132px 1fr;
+    gap: 14px;
+    align-items: baseline;
+    max-width: calc(var(--measure) + 146px);
+  }
+
+  .watch .when {
+    font-family: var(--f-data);
+    font-size: 10.5px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    line-height: 1.5;
+    text-transform: uppercase;
+    color: var(--orange);
+  }
+
+  .watch b { color: var(--ink); font-weight: 600; }
+
+  /* ---------- Sources ---------- */
+
+  .sources {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    font-family: var(--f-data);
+    font-size: 12px;
+  }
+
+  .sources li {
+    display: grid;
+    grid-template-columns: 22px 1fr;
+    gap: 8px;
+    color: var(--muted);
+  }
+
+  .sources span { font-variant-numeric: tabular-nums; }
+
+  .sources + .section-note { margin-top: 26px; }
+
+  /* ---------- Method + footer ---------- */
+
+  .method {
+    font-family: var(--f-data);
+    font-size: 11px;
+    line-height: 1.7;
+    color: var(--muted);
+    padding: 24px 0 30px;
+    border-top: 1px solid var(--hairline);
+    max-width: 74ch;
+  }
+
+  footer {
+    background: var(--navy-deep);
+    color: rgba(255,255,255,0.6);
+    padding: 16px 44px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    justify-content: space-between;
+    align-items: center;
+    font-family: var(--f-data);
+    font-size: 10.5px;
+    letter-spacing: 0.08em;
+  }
+
+  footer .mark {
+    font-family: var(--f-display);
+    font-weight: 800;
+    font-size: 12px;
+    letter-spacing: 0.16em;
+    color: #fff;
+  }
+
+  @media (max-width: 620px) {
+    .masthead, main, footer { padding-inline: 24px; }
+    .exec { padding: 22px 20px; }
+    .stats { grid-template-columns: 1fr; }
+    .edition { text-align: left; }
+  }
+
+  @media print {
+    body { background: #fff; }
+    .sheet { max-width: none; }
+    section { break-inside: avoid; }
+    .item { break-inside: avoid; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; transition: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<div class="sheet">
+
+  <header class="masthead">
+    <div class="masthead-top">
+      <div class="wordmark">COVEY<span>NOTICIAS RECIENTES</span></div>
+      <div class="edition">
+        <strong>Edición 25.12.2026</strong>
+        Viernes · Desde la edición del 24.12<br>Actualizado 07:13 CET
+      </div>
+    </div>
+    <h1>La DGT amplía los plazos de todos sus trámites y multas, pero matriculaciones, transferencias y bajas siguen paradas; los transportistas autónomos seguirán en módulos en 2027; sin operaciones nuevas en la competencia</h1>
+    <p>Informe diario de menciones, competidores, mercado y regulación para el alquiler y renting de vehículos industriales en España.</p>
+  </header>
+  <div class="rule-accent"></div>
+
+  <main>
+
+    <section class="exec">
+      <span class="badge">Resumen ejecutivo</span>
+      <h2>Lo que necesitas saber hoy</h2>
+      <p class="section-note">Nuevas 1 · Actualizadas 1 · Menciones 0 · Competencia 0 · Sector 0 · Regulación 2</p>
+      <ol>
+        <li><div><b>La DGT ha ampliado los plazos de todos sus trámites, multas incluidas, con efecto desde el 22 de diciembre</b> [01]. Ayer seguían corriendo. Las multas municipales y la ITV quedan fuera, así que esas hay que seguir atendiéndolas a tiempo [02].</div></li>
+        <li><div><b>Matriculaciones, transferencias y bajas siguen paradas y sin fecha de vuelta</b> [02]. Los vehículos nuevos pendientes de matricular no se pueden entregar, y la ampliación de plazos no cubre el impuesto de circulación de 2027 [02].</div></li>
+        <li><div><b>Los transportistas autónomos podrán seguir en módulos en 2027 con el límite de 125.000 euros de facturación</b> [06]. El BOE publicó ayer la convalidación del decreto [05]. Afecta a clientes, no a Covey.</div></li>
+      </ol>
+    </section>
+
+    <section>
+      <span class="badge">Menciones de Covey</span>
+      <h2>Covey en los medios</h2>
+      <p class="section-note">Menciones externas en prensa, sectorial, notas de prensa y licitaciones · 24–25.12.2026</p>
+      <div class="empty">
+        <b>Sin menciones externas en la ventana.</b> Se ha buscado «Covey Alquiler» junto a furgonetas y frigoríficos. No ha aparecido ninguna noticia fechada entre ayer y hoy.
+      </div>
+    </section>
+
+    <section>
+      <span class="badge">Competidores</span>
+      <h2>Movimientos de la competencia</h2>
+      <p class="section-note">Renting, alquiler flexible y gestión de flotas · operaciones, resultados y cambios directivos</p>
+      <div class="empty">
+        <b>Sin novedades de competidores en la ventana.</b> Se han buscado compras, ventas, fusiones, entradas de fondos y concursos en español, francés e inglés, con búsquedas propias para Northgate, Fraikin, Petit Forestier y Alquiber. No ha aparecido ninguna operación nueva. Las que siguen abiertas, Fraikin y ESP Solutions, están en Señales a seguir.
+      </div>
+    </section>
+
+    <section>
+      <span class="badge">Sector y mercado</span>
+      <h2>Sin novedades en la ventana; una compra en el transporte frigorífico francés</h2>
+      <p class="section-note">Oferta de vehículo comercial, matriculaciones e inversión en flota</p>
+      <div class="items">
+        <article class="item contexto">
+          <div class="item-rail"></div>
+          <div class="item-body">
+            <div class="meta">
+              <span class="chip contexto">Contexto vigente</span>
+              <span>Dachser · Chabas</span>
+              <span>·</span>
+              <span>Ruta del Transporte</span>
+              <span>·</span>
+              <span>Publicado 23.12.2026 — fuera de ventana</span>
+            </div>
+            <h3>Dachser prevé comprar Chabas, transportista frigorífico francés con delegación en Girona</h3>
+            <p>El grupo logístico alemán quiere adquirir el 100 % de Chabas, especializado en alimentos a temperatura controlada. La empresa tiene 16 delegaciones, una de ellas en Girona, y más de 400 vehículos propios entre tractoras, semirremolques y camiones rígidos. Falta la autorización de competencia en Francia; el cierre se espera en el primer trimestre de 2027 y el importe no se ha hecho público [08].</p>
+            <p class="why"><b>Por qué importa · Comercial · Contexto:</b> es una operación entre transportistas, no entre empresas de alquiler, y su peso está en Francia. Interesa a la delegación de Covey en Girona si trabaja con Chabas o con Dachser, porque las decisiones de flota podrían pasar al nuevo dueño en 2027.</p>
+            <p class="src"><a href="https://www.rutadeltransporte.com/flotas/flotas/dachser-preve-comprar-chabas-operador-frances-especializado-en-logistica-alimentaria.html">rutadeltransporte.com →</a> · [08]</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <span class="badge">Regulación y normativa</span>
+      <h2>Marco regulatorio</h2>
+      <p class="section-note">ZBE, transporte de mercancías, ATP frigorífico, fiscalidad del renting y ayudas</p>
+      <div class="items">
+        <article class="item alta">
+          <div class="item-rail"></div>
+          <div class="item-body">
+            <div class="meta">
+              <span class="chip alta">Relevancia alta</span>
+              <span class="chip">Actualizado</span>
+              <span>DGT</span>
+              <span>·</span>
+              <span>Diario de Transporte · Carwow · El Español · Xataka</span>
+              <span>·</span>
+              <span>24.12.2026</span>
+            </div>
+            <h3>La DGT amplía los plazos de todos sus trámites desde el 22 de diciembre, pero matriculaciones, transferencias y bajas siguen paradas</h3>
+            <p>Cambia respecto a ayer que los plazos ya no corren: la DGT ha ampliado los de todos sus procedimientos de vehículos, conductores y sanciones, con efecto desde el 22.12 y hasta que los servicios vuelvan de forma segura [01]. Fuentes del organismo aseguran que no habrá recargo si estos días vence el pago con descuento de una multa [03]. No se puede matricular ni en persona ni por vía telemática [04], tampoco transferir ni dar de baja, y no hay fecha de vuelta; algunos colegios de gestores no esperan indicaciones nuevas antes del 8 de enero [02]. La ampliación no cubre el impuesto de circulación, la ITV ni las multas municipales de aparcamiento o de zonas de bajas emisiones, y la DGT no ha aclarado qué pasa con los plazos vencidos antes del 22.12 [02].</p>
+            <p class="why"><b>Por qué importa · Operaciones · Actuar:</b> separar hoy las multas de la DGT, cuyo plazo queda ampliado, de las municipales, que hay que seguir contestando a tiempo. Revisar aparte las de la DGT que vencían antes del 22.12. Flota y compras: contar con que los vehículos nuevos pendientes de matricular no podrán entregarse a clientes por ahora. Si hay vehículos para desguace, pedir el certificado de destrucción antes del 31.12 y preguntar al ayuntamiento cómo tratará el recibo de 2027.</p>
+            <p class="src"><a href="https://www.diariodetransporte.com/general/la-dgt-amplia-los-plazos-de-todos-los-tramites-de-trafico-por-el-ciberataque/">diariodetransporte.com →</a> · [01] · <a href="https://www.carwow.es/noticias/8977/dgt-ciberataque-matriculaciones-multas-carne-que-pasa">carwow.es →</a> · [02] · <a href="https://www.elespanol.com/invertia/observatorios/movilidad/20261224/dgt-amplia-plazos-tramites-reciente-ciberataque-sufrio/1003744506892_0.html">elespanol.com →</a> · [03] · <a href="https://www.xataka.com/movilidad/espana-se-queda-estrenar-coches-ciberataque-a-dgt-frena-matriculaciones">xataka.com →</a> · [04]</p>
+          </div>
+        </article>
+        <article class="item contexto">
+          <div class="item-rail"></div>
+          <div class="item-body">
+            <div class="meta">
+              <span class="chip contexto">Relevancia baja</span>
+              <span class="chip">Nuevo</span>
+              <span>Congreso · Ministerio de Hacienda</span>
+              <span>·</span>
+              <span>BOE · Ruta del Transporte</span>
+              <span>·</span>
+              <span>24.12.2026</span>
+            </div>
+            <h3>Los transportistas autónomos podrán seguir en módulos en 2027: el BOE publica la convalidación del decreto</h3>
+            <p>El BOE publicó ayer el acuerdo del Congreso, del 22.12, que convalida el Real Decreto-ley 43/2026 [05]. El decreto mantiene en 2027 el límite de 125.000 euros de facturación anual para tributar por módulos; Fenadismer calcula que lo usan más de 30.000 transportistas [06]. Quien quiera renunciar a los módulos para 2027, o volver a ellos, tiene hasta el 31.12 [07].</p>
+            <p class="why"><b>Por qué importa · Comercial · Informar:</b> no cambia nada en la fiscalidad de Covey. Afecta a los clientes que sean transportistas autónomos en módulos: conservan en 2027 el régimen que ya tenían, sin tener que cambiar de sistema por el límite de facturación.</p>
+            <p class="src"><a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27040">boe.es →</a> · [05] · <a href="https://www.rutadeltransporte.com/noticias-transporte/el-congreso-convalida-la-prorroga-de-los-modulos-en-el-ultimo-dia-de-legislatura.html">rutadeltransporte.com →</a> · [06] · <a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24701">boe.es →</a> · [07]</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <span class="badge">Señales a seguir</span>
+      <h2>Qué vigilar los próximos días</h2>
+      <ul class="watch">
+        <li>
+          <span class="when">Abierta desde 22.12 · 31.12</span>
+          <div><b>Vuelta de los servicios de la DGT.</b> No hay fecha; el organismo la comunicará por sus canales [01]. Operaciones: comprobarlo cada mañana, porque la ampliación de plazos termina cuando se restablezca el servicio. El 31.12 es el último día para que una baja evite el impuesto de circulación de 2027 [02].</div>
+        </li>
+        <li>
+          <span class="when">Lamberet, desde 23.11 · 29.12</span>
+          <div><b>Ventas de Lamberet, Fraikin y ESP Solutions.</b> El tribunal de Lyon decide sobre el fabricante de carrocerías frigoríficas el martes 29.12 [09]. La compra de Fraikin por Asterion (abierta desde 19.10) sigue pendiente de competencia; la fuente prevé el cierre en el primer trimestre de 2027, aunque también habla del primer semestre [11]. En ESP Solutions (abierta desde 24.12) falta saber si hay comprador y qué pasa con su filial Intertruckrental, también en concurso [10]. Dirección y Flota y compras: comprobar el día 29 quién se queda con Lamberet.</div>
+        </li>
+        <li>
+          <span class="when">Hasta el 31.12 · 14:00</span>
+          <div><b>Plan Auto+ para empresas.</b> Según el recuento del 11.12, el último disponible en la fuente, quedaban 5,37 millones en la partida de empresas; el plazo cierra el 31.12 a las 14:00 [12]. Flota y compras: si Covey va a pedir la ayuda, presentar la solicitud antes de esa hora.</div>
+        </li>
+        <li>
+          <span class="when">Abierta desde 19.11 · 15.01.2027</span>
+          <div><b>Paro indefinido de conductores profesionales.</b> Convocado desde el 15.01.2027 [13], el mismo día en que vence el plazo del informe sobre la jubilación anticipada [14]. Operaciones: confirmar en la semana del 11 de enero si se mantiene, para prever los traslados de vehículos entre delegaciones.</div>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <span class="badge">Fuentes</span>
+      <h2>Consultado hoy</h2>
+      <p class="section-note">Citadas en el informe · el número es el que aparece en cada ítem</p>
+      <ol class="sources">
+        <li><span>01</span><a href="https://www.diariodetransporte.com/general/la-dgt-amplia-los-plazos-de-todos-los-tramites-de-trafico-por-el-ciberataque/">Diario de Transporte — La DGT amplía los plazos de todos los trámites de Tráfico por el ciberataque (24.12.2026)</a></li>
+        <li><span>02</span><a href="https://www.carwow.es/noticias/8977/dgt-ciberataque-matriculaciones-multas-carne-que-pasa">Carwow — El ciberataque a la DGT crea el caos con las matriculaciones paradas y sin fecha a la vista (24.12.2026)</a></li>
+        <li><span>03</span><a href="https://www.elespanol.com/invertia/observatorios/movilidad/20261224/dgt-amplia-plazos-tramites-reciente-ciberataque-sufrio/1003744506892_0.html">El Español (Invertia) — La DGT amplía los plazos de todos los trámites tras el reciente ciberataque (24.12.2026)</a></li>
+        <li><span>04</span><a href="https://www.xataka.com/movilidad/espana-se-queda-estrenar-coches-ciberataque-a-dgt-frena-matriculaciones">Xataka — España se queda sin estrenar coches: el ciberataque a la DGT frena las matriculaciones (24.12.2026)</a></li>
+        <li><span>05</span><a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27040">BOE — Convalidación del Real Decreto-ley 43/2026 por la Diputación Permanente del Congreso (24.12.2026)</a></li>
+        <li><span>06</span><a href="https://www.rutadeltransporte.com/noticias-transporte/el-congreso-convalida-la-prorroga-de-los-modulos-en-el-ultimo-dia-de-legislatura.html">Ruta del Transporte — El Congreso convalida la prórroga de los módulos en el último día de legislatura (22.12.2026)</a></li>
+        <li><span>07</span><a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24701">BOE — Real Decreto-ley 43/2026, de 24 de noviembre (25.11.2026)</a></li>
+        <li><span>08</span><a href="https://www.rutadeltransporte.com/flotas/flotas/dachser-preve-comprar-chabas-operador-frances-especializado-en-logistica-alimentaria.html">Ruta del Transporte — Dachser prevé comprar Chabas, operador francés especializado en logística alimentaria (23.12.2026)</a></li>
+        <li><span>09</span><a href="https://journaldupoidslourd.com/constructeurs/reprise-lamberet-decision-tribunal-29-decembre/">Journal du Poids Lourd — Reprise de Lamberet : la grande annonce approche (23.12.2026)</a></li>
+        <li><span>10</span><a href="https://www.rutadeltransporte.com/noticias-transporte/esp-solutions-entra-en-concurso-de-acreedores.html">Ruta del Transporte — ESP Solutions entra en concurso de acreedores (23.12.2026)</a></li>
+        <li><span>11</span><a href="https://journalauto.com/journal-des-flottes/fraikin-sur-le-point-detre-vendu-a-un-fonds-espagnol/">Journal des Flottes — Fraikin sur le point d'être vendu à un fonds espagnol (13.10.2026)</a></li>
+        <li><span>12</span><a href="https://autonomiacocheselectricos.es/ayudas/">Autonomía Coches Eléctricos — Ayudas a la compra: MOVES y Plan Auto+ (recuento del 11.12.2026)</a></li>
+        <li><span>13</span><a href="https://www.diariodetransporte.com/general/ministerios-y-leyes/los-sindicatos-convocan-huelga-indefinida-de-conductores-profesionales-en-enero/">Diario de Transporte — Los sindicatos convocan huelga indefinida de conductores profesionales en enero (16.12.2026)</a></li>
+        <li><span>14</span><a href="https://www.fenadismerencarretera.com/retrasada-la-huelga-general-de-transporte-al-15-de-enero/">Fenadismer en Carretera — Retrasada la huelga general de transporte al 15 de enero (17.12.2026)</a></li>
+      </ol>
+      <p class="section-note">Revisadas sin novedad en la ventana</p>
+      <ul class="sources">
+        <li><span>—</span><a href="https://www.fraikin.es/es/newsroom-es">Fraikin España — sala de prensa</a></li>
+        <li><span>—</span><a href="https://www.northgate.es/sobre-nosotros/actualidad">Northgate Renting Flexible — actualidad</a></li>
+        <li><span>—</span><a href="https://www.alquiber.es/blog/">Alquiber — blog</a></li>
+        <li><span>—</span><a href="https://www.petitforestier.com/es-es/">Petit Forestier España — portada</a></li>
+        <li><span>—</span><a href="https://www.ae-renting.es/">AER — portada</a></li>
+        <li><span>—</span><a href="https://renting-automocion.com/">Renting Automoción — portada</a></li>
+        <li><span>—</span><a href="https://trans.info/es">trans.info — portada en español</a></li>
+        <li><span>—</span><a href="https://www.cadenadesuministro.es/">Cadena de Suministro — portada</a></li>
+        <li><span>—</span><a href="https://ganvam.es/">Ganvam — portada</a></li>
+        <li><span>—</span><a href="https://www.anfac.com/">ANFAC — portada</a></li>
+        <li><span>—</span><a href="https://www.cetm.es/">CETM — portada</a></li>
+        <li><span>—</span><a href="https://www.flotauto.com/">Flotauto — portada</a></li>
+        <li><span>—</span><a href="https://www.voxlog.fr/">Voxlog — portada</a></li>
+        <li><span>—</span><a href="https://franceroutes.fr/">France Routes — portada</a></li>
+      </ul>
+    </section>
+
+    <p class="method">
+      <b>Método.</b> Edición completa del 25.12.2026, con ventana desde la edición anterior del 24.12.2026 (07:12 CET) hasta hoy a las 07:13 CET.
+    </p>
+
+  </main>
+
+  <footer>
+    <span class="mark">COVEY</span>
+    <span>Noticias recientes · Edición 25.12.2026</span>
+  </footer>
+
+</div>
+
+<script id="covey-nav" src="../../../nav.js" data-fecha="2026-12-25" defer></script>
+</body>
+</html>
