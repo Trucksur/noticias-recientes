@@ -1,6 +1,12 @@
 {
   "ediciones": [
     {
+      "fecha": "2027-01-01",
+      "ruta": "2027/01/01/",
+      "titular": "Los desguaces aseguran que las bajas bloqueadas por el ciberataque a la DGT no pagarán el impuesto de circulación de 2027; anulada la huelga de conductores del 15 de enero, según CCOO; sin operaciones nuevas en la competencia",
+      "alta": 1
+    },
+    {
       "fecha": "2026-12-31",
       "ruta": "2026/12/31/",
       "titular": "El tribunal de Lyon entrega Lamberet, fabricante de carrocerías frigoríficas, al grupo turco Prive Holding; la DGT vuelve a matricular los expedientes completos; hoy a medianoche acaba el plazo para comunicar las bajas de desguace",
